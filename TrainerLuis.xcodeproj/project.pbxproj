@@ -3,79 +3,45 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		A1B2C3D4000000000000040B /* SupersetDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000040A /* SupersetDetailView.swift */; };
-		A1B2C3D40000000000000409 /* SetTimerNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000408 /* SetTimerNotifier.swift */; };
-		A1B2C3D40000000000000407 /* SetTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000406 /* SetTimerView.swift */; };
-		A1B2C3D40000000000000405 /* DurationField.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000404 /* DurationField.swift */; };
-		A1B2C3D40000000000000403 /* AppSchema.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000402 /* AppSchema.swift */; };
-		A1B2C3D40000000000000401 /* SetMeasure.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000400 /* SetMeasure.swift */; };
-		01859630409CD343AB064AC8 /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CEAA2E221861E160AF0E8A4 /* ExerciseDetailView.swift */; };
-		1319CA21D45443A8A095F6BD /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FDDBDC0C5DA0564F9E6393 /* Exercise.swift */; };
-		1B24D0FAEC0FDB2E8BE619EE /* WorkoutExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = B333F267A93376B448352B56 /* WorkoutExercise.swift */; };
-		2F4462534E4C78321A04EF91 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D3BB7A016FC342B8858C93E /* WorkoutListView.swift */; };
-		31868A83747B2629600F42A3 /* WorkoutDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B2A845629A1EEDB27AF82BD /* WorkoutDetailView.swift */; };
-		4388ED09B3A581E08B1048DB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6942B2147F9B2A0972084784 /* Assets.xcassets */; };
-		4ED3E10833613685BEA246FF /* TrainerLuisApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CF8BF2040C439CA897BFC01 /* TrainerLuisApp.swift */; };
-		7A9E44A030217762007E118D /* WorkoutExerciseDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9E449F30217762007E118D /* WorkoutExerciseDraft.swift */; };
-		7B78B01B8060B078A53E2A9B /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 226654EB3F097AB191D9D5D6 /* VideoPlayerView.swift */; };
-		A1B2C3D40000000000000102 /* NumberField.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000101 /* NumberField.swift */; };
-		A1B2C3D40000000000000104 /* DuplicateWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000103 /* DuplicateWorkoutView.swift */; };
-		AF1DAF275671A9272B12E928 /* ExerciseLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A3268E9BCBDEE715741611 /* ExerciseLibraryView.swift */; };
-		AF9C23E6D6D2DA9C8B87A4F9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C73657BC18E1835D0A955173 /* ContentView.swift */; };
-		CFDD2524161A9FF1A0438FCD /* Workout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F85BB850ABC0F48636EE3CC /* Workout.swift */; };
-		E5B834184136A3609928D2DD /* CreateExerciseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E16D451176400CDE04E3086 /* CreateExerciseView.swift */; };
-		EDBA99DF4AEBE6C8EACFA1AB /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11F5A22199F61C2C415BD67 /* CalendarView.swift */; };
-		F11ABC17446200DFA826C3BE /* CreateWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FDDC106BAAE7836A816D927 /* CreateWorkoutView.swift */; };
-		A1B2C3D40000000000000202 /* ExercisePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000201 /* ExercisePickerView.swift */; };
-		A1B2C3D40000000000000204 /* PreviewSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000203 /* PreviewSupport.swift */; };
-		A1B2C3D40000000000000310 /* WorkoutSourcePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000300 /* WorkoutSourcePickerView.swift */; };
-		A1B2C3D40000000000000311 /* WorkoutBlockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000301 /* WorkoutBlockView.swift */; };
-		A1B2C3D40000000000000312 /* WorkoutRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000302 /* WorkoutRow.swift */; };
-		A1B2C3D40000000000000313 /* ExerciseRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000303 /* ExerciseRow.swift */; };
-		A1B2C3D40000000000000314 /* DayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000304 /* DayCell.swift */; };
-		A1B2C3D40000000000000315 /* NumberPadDoneButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000305 /* NumberPadDoneButton.swift */; };
-/* End PBXBuildFile section */
+/* Begin PBXContainerItemProxy section */
+		5E1A7C0000000000000000A8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34A04005BCAF206EEC990BD9;
+			remoteInfo = TrainerLuis;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		A1B2C3D4000000000000040A /* SupersetDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupersetDetailView.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000408 /* SetTimerNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetTimerNotifier.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000406 /* SetTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetTimerView.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000404 /* DurationField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DurationField.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000402 /* AppSchema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSchema.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000400 /* SetMeasure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetMeasure.swift; sourceTree = "<group>"; };
-		08FDDBDC0C5DA0564F9E6393 /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
-		0D3BB7A016FC342B8858C93E /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
-		1CF8BF2040C439CA897BFC01 /* TrainerLuisApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerLuisApp.swift; sourceTree = "<group>"; };
-		1FDDC106BAAE7836A816D927 /* CreateWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateWorkoutView.swift; sourceTree = "<group>"; };
-		226654EB3F097AB191D9D5D6 /* VideoPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
-		2B2A845629A1EEDB27AF82BD /* WorkoutDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailView.swift; sourceTree = "<group>"; };
-		3CEAA2E221861E160AF0E8A4 /* ExerciseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseDetailView.swift; sourceTree = "<group>"; };
-		3F85BB850ABC0F48636EE3CC /* Workout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workout.swift; sourceTree = "<group>"; };
-		6942B2147F9B2A0972084784 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		7A9E449F30217762007E118D /* WorkoutExerciseDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutExerciseDraft.swift; sourceTree = "<group>"; };
-		95A3268E9BCBDEE715741611 /* ExerciseLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLibraryView.swift; sourceTree = "<group>"; };
-		9E16D451176400CDE04E3086 /* CreateExerciseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateExerciseView.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000101 /* NumberField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberField.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000103 /* DuplicateWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicateWorkoutView.swift; sourceTree = "<group>"; };
-		B333F267A93376B448352B56 /* WorkoutExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutExercise.swift; sourceTree = "<group>"; };
-		C11F5A22199F61C2C415BD67 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
-		C73657BC18E1835D0A955173 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5E1A7C0000000000000000A3 /* TrainerLuisTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TrainerLuisTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EF6E575659BCF44ECB8DA7E1 /* TrainerLuis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrainerLuis.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A1B2C3D40000000000000201 /* ExercisePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExercisePickerView.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000203 /* PreviewSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewSupport.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000300 /* WorkoutSourcePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSourcePickerView.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000301 /* WorkoutBlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutBlockView.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000302 /* WorkoutRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutRow.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000303 /* ExerciseRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseRow.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000304 /* DayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCell.swift; sourceTree = "<group>"; };
-		A1B2C3D40000000000000305 /* NumberPadDoneButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberPadDoneButton.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5E1A7C0000000000000000A2 /* TrainerLuisTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TrainerLuisTests;
+			sourceTree = "<group>";
+		};
+		F53BCE3C67DA920DF5D6D441 /* TrainerLuis */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TrainerLuis;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
+		5E1A7C0000000000000000A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B804F492588F3A2BE5BD7707 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -86,51 +52,11 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		038FFFDCD976B9FB604203AB /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				A1B2C3D4000000000000040A /* SupersetDetailView.swift */,
-				A1B2C3D40000000000000408 /* SetTimerNotifier.swift */,
-				A1B2C3D40000000000000406 /* SetTimerView.swift */,
-				A1B2C3D40000000000000404 /* DurationField.swift */,
-				C11F5A22199F61C2C415BD67 /* CalendarView.swift */,
-				0D3BB7A016FC342B8858C93E /* WorkoutListView.swift */,
-				2B2A845629A1EEDB27AF82BD /* WorkoutDetailView.swift */,
-				1FDDC106BAAE7836A816D927 /* CreateWorkoutView.swift */,
-				95A3268E9BCBDEE715741611 /* ExerciseLibraryView.swift */,
-				3CEAA2E221861E160AF0E8A4 /* ExerciseDetailView.swift */,
-				9E16D451176400CDE04E3086 /* CreateExerciseView.swift */,
-				226654EB3F097AB191D9D5D6 /* VideoPlayerView.swift */,
-				A1B2C3D40000000000000305 /* NumberPadDoneButton.swift */,
-				A1B2C3D40000000000000304 /* DayCell.swift */,
-				A1B2C3D40000000000000303 /* ExerciseRow.swift */,
-				A1B2C3D40000000000000302 /* WorkoutRow.swift */,
-				A1B2C3D40000000000000301 /* WorkoutBlockView.swift */,
-				A1B2C3D40000000000000300 /* WorkoutSourcePickerView.swift */,
-				A1B2C3D40000000000000201 /* ExercisePickerView.swift */,
-				A1B2C3D40000000000000103 /* DuplicateWorkoutView.swift */,
-				A1B2C3D40000000000000101 /* NumberField.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		849E4FBCB3714C27F1E17372 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				A1B2C3D40000000000000402 /* AppSchema.swift */,
-				A1B2C3D40000000000000400 /* SetMeasure.swift */,
-				08FDDBDC0C5DA0564F9E6393 /* Exercise.swift */,
-				3F85BB850ABC0F48636EE3CC /* Workout.swift */,
-				B333F267A93376B448352B56 /* WorkoutExercise.swift */,
-				7A9E449F30217762007E118D /* WorkoutExerciseDraft.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
 		8CB695B89F15D64CF154F9CA = {
 			isa = PBXGroup;
 			children = (
 				F53BCE3C67DA920DF5D6D441 /* TrainerLuis */,
+				5E1A7C0000000000000000A2 /* TrainerLuisTests */,
 				942A9A1A63793D61082FFAA8 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -139,21 +65,9 @@
 			isa = PBXGroup;
 			children = (
 				EF6E575659BCF44ECB8DA7E1 /* TrainerLuis.app */,
+				5E1A7C0000000000000000A3 /* TrainerLuisTests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		F53BCE3C67DA920DF5D6D441 /* TrainerLuis */ = {
-			isa = PBXGroup;
-			children = (
-				1CF8BF2040C439CA897BFC01 /* TrainerLuisApp.swift */,
-				C73657BC18E1835D0A955173 /* ContentView.swift */,
-				A1B2C3D40000000000000203 /* PreviewSupport.swift */,
-				849E4FBCB3714C27F1E17372 /* Models */,
-				038FFFDCD976B9FB604203AB /* Views */,
-				6942B2147F9B2A0972084784 /* Assets.xcassets */,
-			);
-			path = TrainerLuis;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -171,10 +85,34 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				F53BCE3C67DA920DF5D6D441 /* TrainerLuis */,
+			);
 			name = TrainerLuis;
 			productName = TrainerLuis;
 			productReference = EF6E575659BCF44ECB8DA7E1 /* TrainerLuis.app */;
 			productType = "com.apple.product-type.application";
+		};
+		5E1A7C0000000000000000A1 /* TrainerLuisTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5E1A7C0000000000000000A9 /* Build configuration list for PBXNativeTarget "TrainerLuisTests" */;
+			buildPhases = (
+				5E1A7C0000000000000000A4 /* Sources */,
+				5E1A7C0000000000000000A5 /* Frameworks */,
+				5E1A7C0000000000000000A6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5E1A7C0000000000000000A7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5E1A7C0000000000000000A2 /* TrainerLuisTests */,
+			);
+			name = TrainerLuisTests;
+			productName = TrainerLuisTests;
+			productReference = 5E1A7C0000000000000000A3 /* TrainerLuisTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -183,16 +121,19 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
+				LastSwiftUpdateCheck = 2710;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					34A04005BCAF206EEC990BD9 = {
 						CreatedOnToolsVersion = 15.0;
 					};
+					5E1A7C0000000000000000A1 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 34A04005BCAF206EEC990BD9;
+					};
 				};
 			};
 			buildConfigurationList = A75BF504ADBE5A5423D7CA1F /* Build configuration list for PBXProject "TrainerLuis" */;
-			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,65 +141,58 @@
 				Base,
 			);
 			mainGroup = 8CB695B89F15D64CF154F9CA;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = 942A9A1A63793D61082FFAA8 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				34A04005BCAF206EEC990BD9 /* TrainerLuis */,
+				5E1A7C0000000000000000A1 /* TrainerLuisTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		5E1A7C0000000000000000A6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8E8A406124A99A2C1D9A1238 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4388ED09B3A581E08B1048DB /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		5E1A7C0000000000000000A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A8845CE5F531D368403AFF88 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1B2C3D4000000000000040B /* SupersetDetailView.swift in Sources */,
-				A1B2C3D40000000000000409 /* SetTimerNotifier.swift in Sources */,
-				A1B2C3D40000000000000407 /* SetTimerView.swift in Sources */,
-				A1B2C3D40000000000000405 /* DurationField.swift in Sources */,
-				A1B2C3D40000000000000403 /* AppSchema.swift in Sources */,
-				A1B2C3D40000000000000401 /* SetMeasure.swift in Sources */,
-				4ED3E10833613685BEA246FF /* TrainerLuisApp.swift in Sources */,
-				AF9C23E6D6D2DA9C8B87A4F9 /* ContentView.swift in Sources */,
-				1319CA21D45443A8A095F6BD /* Exercise.swift in Sources */,
-				CFDD2524161A9FF1A0438FCD /* Workout.swift in Sources */,
-				1B24D0FAEC0FDB2E8BE619EE /* WorkoutExercise.swift in Sources */,
-				EDBA99DF4AEBE6C8EACFA1AB /* CalendarView.swift in Sources */,
-				2F4462534E4C78321A04EF91 /* WorkoutListView.swift in Sources */,
-				31868A83747B2629600F42A3 /* WorkoutDetailView.swift in Sources */,
-				F11ABC17446200DFA826C3BE /* CreateWorkoutView.swift in Sources */,
-				7A9E44A030217762007E118D /* WorkoutExerciseDraft.swift in Sources */,
-				AF1DAF275671A9272B12E928 /* ExerciseLibraryView.swift in Sources */,
-				01859630409CD343AB064AC8 /* ExerciseDetailView.swift in Sources */,
-				E5B834184136A3609928D2DD /* CreateExerciseView.swift in Sources */,
-				7B78B01B8060B078A53E2A9B /* VideoPlayerView.swift in Sources */,
-				A1B2C3D40000000000000315 /* NumberPadDoneButton.swift in Sources */,
-				A1B2C3D40000000000000314 /* DayCell.swift in Sources */,
-				A1B2C3D40000000000000313 /* ExerciseRow.swift in Sources */,
-				A1B2C3D40000000000000312 /* WorkoutRow.swift in Sources */,
-				A1B2C3D40000000000000311 /* WorkoutBlockView.swift in Sources */,
-				A1B2C3D40000000000000310 /* WorkoutSourcePickerView.swift in Sources */,
-				A1B2C3D40000000000000204 /* PreviewSupport.swift in Sources */,
-				A1B2C3D40000000000000202 /* ExercisePickerView.swift in Sources */,
-				A1B2C3D40000000000000104 /* DuplicateWorkoutView.swift in Sources */,
-				A1B2C3D40000000000000102 /* NumberField.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5E1A7C0000000000000000A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34A04005BCAF206EEC990BD9 /* TrainerLuis */;
+			targetProxy = 5E1A7C0000000000000000A8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		06099EBB98BE33EB6F943A7F /* Release */ = {
@@ -344,11 +278,51 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.trainerluis.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5E1A7C0000000000000000AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8D2KHY3885;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trainerluis.appTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TrainerLuis.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TrainerLuis";
+			};
+			name = Debug;
+		};
+		5E1A7C0000000000000000AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8D2KHY3885;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trainerluis.appTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TrainerLuis.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TrainerLuis";
 			};
 			name = Release;
 		};
@@ -443,9 +417,9 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.trainerluis.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -454,6 +428,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		5E1A7C0000000000000000A9 /* Build configuration list for PBXNativeTarget "TrainerLuisTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E1A7C0000000000000000AA /* Debug */,
+				5E1A7C0000000000000000AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		93FF2AA24F8E813F30D36EE6 /* Build configuration list for PBXNativeTarget "TrainerLuis" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
